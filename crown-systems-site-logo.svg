@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="220" y1="180" x2="804" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0CA7A"/>
+      <stop offset="1" stop-color="#D7B267"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1024" height="1024" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="#08111F"/>
+  <rect x="120" y="120" width="784" height="784" rx="180" fill="#101B2E" stroke="url(#gold)" stroke-width="10"/>
+  <rect x="160" y="160" width="704" height="704" rx="145" stroke="#D7B267" stroke-opacity="0.22" stroke-width="4"/>
+  <rect x="190" y="190" width="644" height="644" rx="128" stroke="#F0CA7A" stroke-opacity="0.12" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <text x="512" y="590" text-anchor="middle" font-size="420" fill="url(#gold)" font-family="Georgia, 'Times New Roman', serif">♛</text>
+  </g>
+</svg>
